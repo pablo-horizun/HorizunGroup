@@ -1,68 +1,47 @@
-<div align="center">
+# Horizun Group: agentes de IA, BIM y datos para construcción
 
-<a href="https://horizunhub.com">
-<img src="https://horizunhub.com/brand/og-image.png" alt="Horizun Group — BIM, data and AI for construction" width="640">
-</a>
+**Horizun Group** es una firma de ingeniería digital para construcción con sede en **Miami, USA**, que trabaja desde 2018. Hacemos servidores Model Context Protocol (MCP) de código abierto para que agentes de IA como Claude, ChatGPT y Codex trabajen dentro de Autodesk Revit, Navisworks, Civil 3D, Microsoft Project y Power BI, y los usamos en proyectos de construcción en Estados Unidos, el Caribe y América Latina.
 
-# Horizun Group
+[![Un agente de IA audita las láminas de la Casa Horizun en Autodesk Revit](https://raw.githubusercontent.com/HorizunGroup/horizun-revit-mcp/main/docs/course-thumbnail.jpg)](https://horizunhub.com/?utm_source=github&utm_medium=profile&utm_campaign=perfil)
 
-**BIM, datos e IA para la construcción.** Operando desde 2018 · 500+ profesionales formados en 7 países de LATAM.
+**[Horizun Hub](https://horizunhub.com/?utm_source=github&utm_medium=profile&utm_campaign=perfil)** (herramientas y cursos) · **[horizungroup.com](https://www.horizungroup.com)** (servicios) · [YouTube](https://www.youtube.com/@HorizunHub) · [Perfil de la organización en GitHub](https://github.com/HorizunGroup)
 
-[![Horizun Hub](https://img.shields.io/badge/Horizun_Hub-horizunhub.com-0A66C2?style=for-the-badge)](https://horizunhub.com)
-[![PowerBIM Online](https://img.shields.io/badge/PowerBIM_Online-pbim.horizunhub.com-1F6FEB?style=for-the-badge)](https://pbim.horizunhub.com)
-[![HorizunHub](https://img.shields.io/badge/HorizunHub-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@HorizunHub)
+## Servidores MCP de código abierto para los programas de construcción
 
-</div>
+Cada servidor es un producto aparte, con su instalador y sus versiones. Comparten tres reglas: herramientas tipadas que cambian el modelo, el dibujo o el cronograma, no solo lo consultan; cada cambio se ensaya, se aplica cuando lo confirmas y se relee; y todo corre en tu computador.
 
----
+| Servidor MCP | Programa | Qué hace el agente de IA | Edición gratuita (diciembre de 2026) |
+|---|---|---|---|
+| [Horizun Revit MCP](https://github.com/HorizunGroup/horizun-revit-mcp) | Autodesk Revit 2023–2027 | Modela, documenta y audita un proyecto de Revit | 6.0.0, Apache-2.0, 110 herramientas |
+| [NavisCoord](https://github.com/HorizunGroup/naviscoord-mcp) | Autodesk Navisworks Manage 2024–2026 | Convierte las interferencias en problemas priorizados, causas raíz y plan de trabajo | 1.1.2, MIT, 53 herramientas |
+| [Horizun Civil 3D MCP](https://github.com/HorizunGroup/horizun-civil3d-mcp) | Autodesk Civil 3D 2024–2026 | Superficies, alineamientos, perfiles, corredores, redes y planos | 0.9.7, Apache-2.0, 28 herramientas |
+| [Horizun MS Project MCP](https://github.com/HorizunGroup/horizun-msproject-mcp) | Microsoft Project y archivos de Primavera | Ruta crítica, revisión DCMA de 14 puntos, valor ganado y cambios verificados al cronograma | 1.6.4, MIT, 27 herramientas |
+| [Horizun PBI MCP](https://github.com/HorizunGroup/horizun-pbi-mcp) | Power BI Desktop y `.pbip` | Construye, audita y repara modelos y páginas de informe | 2.2.1, Apache-2.0, 140 herramientas |
 
-## 👋 Quiénes somos
+Los servidores se pasan el trabajo con archivos que el agente lleva de uno a otro: choques entre Navisworks y Revit, terreno de Civil 3D a Revit, cronogramas para el 4D y datos del modelo para Power BI. Qué conexiones están probadas en vivo: [ecosistema Horizun](https://horizunhub.com/ecosistema/?utm_source=github&utm_medium=profile&utm_campaign=perfil).
 
-Somos un equipo AEC que construye el arsenal que nosotros mismos usamos en obra: apps propias, tableros de Power BI conectados al modelo, automatización con IA y formación aplicada. Nada de teoría: todo sale de proyectos reales de construcción en Latinoamérica.
+## Ediciones Pro y Horizun Hub
 
-Todo vive en [Horizun Hub](https://horizunhub.com): un solo plan, todo incluido.
+Cada servidor tiene además una edición Pro, que se instala y se actualiza con [Horizun Suite](https://horizunhub.com/apps/horizun-suite/?utm_source=github&utm_medium=profile&utm_campaign=perfil) y viene en un solo [plan anual](https://horizunhub.com/precios/?utm_source=github&utm_medium=profile&utm_campaign=perfil). [Horizun Revit MCP Pro](https://horizunhub.com/apps/horizun-revit-mcp-pro/?utm_source=github&utm_medium=profile&utm_campaign=perfil) tiene 152 herramientas y 706 operaciones (diciembre de 2026).
 
-## 🧠 Liderazgo experto
+En Horizun Hub también están la [Academia](https://horizunhub.com/academia/?utm_source=github&utm_medium=profile&utm_campaign=perfil), con cursos para dirigir agentes de IA en Revit, Power BI y Project; PowerBIM Exporter para Revit y Civil 3D; PowerBIM Online; los visuales de Power BI BuildMotion y CopyToExcel; Horizun Connector para Autodesk Construction Cloud y BIM 360, y Horizun AR.
 
-**Pablo Alejandro Zúñiga Guevara** es fundador y CEO de Horizun Group, ingeniero civil, especialista en BIM Management y máster en BIM para Ingeniería Civil e Infraestructura.
+## Quiénes somos
 
-Cuenta con más de 10 años liderando implementaciones BIM, VDC, IA, PMO y transformación digital en América Latina. Es profesor y desarrollador de programas BIM en la Pontificia Universidad Javeriana, Autodesk Certified Instructor (Silver), Autodesk Certified Professional en Revit, Microsoft Certified Power BI Data Analyst y profesional buildingSMART.
+Horizun Group lo fundaron en 2018 [Pablo Alejandro Zúñiga Guevara](https://www.horizungroup.com/en/about/pablo-zuniga/) y Daniela Trujillo. Pablo es ingeniero civil, con maestría en BIM para Ingeniería Civil e Infraestructura; es profesor de maestría en la Pontificia Universidad Javeriana Cali y escribe estos servidores MCP. Horizun ha formado a más de 1.000 profesionales en BIM, Power BI e IA aplicada a la construcción.
 
-Su trabajo une ingeniería, construcción real y desarrollo de software: automatización de Revit, auditoría de modelos, Power BI, planificación 4D/5D, interoperabilidad e IA aplicada a proyectos AEC.
+## Preguntas frecuentes
 
-## 🧩 El ecosistema
+**¿Qué hace Horizun Group?** Hace agentes de IA y software para construcción: servidores MCP para Revit, Navisworks, Civil 3D, Microsoft Project y Power BI, las aplicaciones y los cursos de Horizun Hub, y servicios en los que su equipo BIM usa esos agentes en los proyectos del cliente y una persona revisa cada resultado.
 
-| Módulo | Qué es |
-|---|---|
-| 🛠️ Apps | PowerBIM Exporter (Revit y Civil 3D), PowerBIM Online, BuildMotion, CopyToExcel y Family Browser |
-| 🎓 Academia | Curso PowerBIM + IA, diplomado de liderazgo BIM, grabaciones y rutas guiadas |
-| 📊 Power BI | Plantillas .pbit, dashboards y visual propio de modelo 3D dentro de Power BI |
-| 📐 Recursos | Cuantificación (Revit + Navisworks), ejemplos 4D/5D, familias y plantillas |
-| 🤖 IA & Automatización | Flujos con IA aplicados a modelado, auditoría y datos de obra |
-| 🧑‍🏫 Sesiones con experto | Acompañamiento real sobre proyectos, no un foro ni un chatbot |
+**¿Dónde queda Horizun Group?** En Miami, USA. Trabaja con promotores, constructoras y fabricantes de sistemas constructivos en Estados Unidos, el Caribe y América Latina.
 
-## ⭐ Proyectos abiertos
+**¿Los MCP de Horizun son gratis?** Cada uno tiene una edición gratuita y de código abierto en GitHub, con licencia Apache-2.0 o MIT. Las ediciones Pro son de pago y vienen en un solo plan anual en horizunhub.com.
 
-- [Horizun Revit MCP](https://github.com/HorizunGroup/horizun-revit-mcp) — IA conectada con Revit para automatización y operaciones sobre modelos.
-- [Horizun PBI MCP](https://github.com/HorizunGroup/horizun-pbi-mcp) — automatización y conexión con Power BI.
-- [awesome-bim-latam](https://github.com/HorizunGroup/awesome-bim-latam) — lista curada de herramientas, APIs y recursos open source para BIM.
+**¿Con qué asistentes de IA funcionan?** Con Claude Desktop, Claude Code, Codex y ChatGPT, y con otros clientes que usan el Model Context Protocol.
 
-Más recursos abiertos en camino.
+## Contacto
 
-## 🌎 Dónde estamos
+[horizunhub.com](https://horizunhub.com/?utm_source=github&utm_medium=profile&utm_campaign=perfil) · [horizungroup.com](https://www.horizungroup.com) · [YouTube](https://www.youtube.com/@HorizunHub) · [Pablo Zúñiga en LinkedIn](https://www.linkedin.com/in/pablo-alejandro-zuniga-guevara-6b4a49129/)
 
-México · Chile · **Colombia (sede)** · Argentina · Perú · República Dominicana · Venezuela
-
-## 📬 Hablemos
-
-- 🌐 Web: [horizunhub.com](https://horizunhub.com)
-- ▶️ YouTube: [HorizunHub](https://www.youtube.com/@HorizunHub)
-- 👤 Perfil profesional: [Pablo Alejandro Zúñiga Guevara](https://www.linkedin.com/in/pablo-alejandro-zuniga-guevara-6b4a49129/)
-
-> No construimos tecnología como una demo. Construimos las herramientas que los equipos BIM necesitan para entregar proyectos reales.
-
-<div align="center">
-
-**Hecho con 🧱 y datos por Horizun Group · LATAM**
-
-</div>
+Autodesk, Revit, Navisworks y Civil 3D son marcas de Autodesk, Inc.; Microsoft, Power BI y Microsoft Project son marcas del grupo de empresas Microsoft. Horizun Group no está afiliado a ellas ni cuenta con su respaldo.
